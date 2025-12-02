@@ -1,0 +1,7 @@
+POST http://localhost:5000/api/ebirr-payment
+Content-Type: application/json
+
+{
+  "amount": 100,
+  "phone": "0915111249"
+}

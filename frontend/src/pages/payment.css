@@ -1,0 +1,85 @@
+body {
+  background-color: #FFF3E0; /* light beige */
+  font-family: Arial, sans-serif;
+}
+/* Main container */
+.payment-container {
+  max-width: 450px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.08);
+  border-top: 6px solid #4CAF50; /* Ebirr-style green highlight */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.payment-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #333;
+}
+
+/* Success or error message */
+.message {
+  background: #e8fbe9;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border-left: 5px solid #4CAF50;
+  color: #2b7a2b;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Form layout */
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs + dropdown */
+.payment-form input,
+.payment-form select {
+  padding: 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* When input is active */
+.payment-form input:focus,
+.payment-form select:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+}
+
+/* Pay button */
+.payment-form button {
+  padding: 14px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s ease-in-out;
+}
+
+/* Hover effect */
+.payment-form button:hover {
+  background: #45a049;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .payment-container {
+    max-width: 92%;
+    padding: 20px;
+  }
+}
